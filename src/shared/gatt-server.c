@@ -652,6 +652,7 @@ static void find_info_cb(struct bt_att_chan *chan, uint8_t opcode,
 		goto error;
 	}
 
+	mtu = 23;
 	if (!encode_find_info_rsp(server->db, q, mtu, rsp_pdu, &rsp_len)) {
 		ecode = BT_ATT_ERROR_UNLIKELY;
 		goto error;
